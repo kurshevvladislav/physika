@@ -1,4 +1,5 @@
 Установка SFML в помощью vcpkg:
+
 git clone https://github.com/microsoft/vcpkg.git C:\vcpkg
 
 C:\vcpkg\bootstrap-vcpkg.bat
@@ -9,6 +10,7 @@ C:\vcpkg\vcpkg integrate install
 ^ тут желаемый путь
 
 Управление:
+
 1 / 2 / 3 - режимы discrete / CCD / multi-rate
 
 T - следующая сцена
