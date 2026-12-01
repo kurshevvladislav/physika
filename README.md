@@ -9,6 +9,16 @@ C:\vcpkg\vcpkg install "sfml[graphics]:x64-windows"
 C:\vcpkg\vcpkg integrate install
 ^ тут желаемый путь
 
+Debug | x64 → Linker → Input → Additional Dependencies:
+
+sfml-graphics-d.lib;sfml-window-d.lib;sfml-system-d.lib;%(AdditionalDependencies)
+
+Release | x64 → Linker → Input → Additional Dependencies:
+
+sfml-graphics.lib;sfml-window.lib;sfml-system.lib;%(AdditionalDependencies)
+
+
+
 Управление:
 
 1 / 2 / 3 - режимы discrete / CCD / multi-rate
